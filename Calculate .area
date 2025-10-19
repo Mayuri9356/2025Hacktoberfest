@@ -1,0 +1,15 @@
+# calculate_area.py - Hacktoberfest 2025 Contribution
+
+def calculate_rectangle_area(length, width):
+    """Calculates the area of a rectangle."""
+    if length <= 0 or width <= 0:
+        return "Length and width must be positive numbers."
+    return length * width
+
+# Example usage
+l = 10
+w = 5
+area = calculate_rectangle_area(l, w)
+
+print(f"Rectangle with length {l} and width {w}:")
+print(f"Area is: {area}")
